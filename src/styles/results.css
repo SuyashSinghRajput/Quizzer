@@ -1,0 +1,51 @@
+.results-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Heading */
+.results-container h2 {
+  font-size: 2.4rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* General stats */
+.results-container p {
+  font-size: 1.2rem;
+  margin: 0.8rem 0;
+  opacity: 0.9;
+}
+
+/* Highlighted score */
+.results-container p.score {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 1.8rem 0;
+  color: #fcd34d; /* soft gold */
+}
+
+/* Button */
+.results-container button {
+  margin-top: 2rem;
+  padding: 0.9rem 2.2rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 28px;
+  background: linear-gradient(90deg, #6ee7b7, #60a5fa);
+  color: #04202b;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.results-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
