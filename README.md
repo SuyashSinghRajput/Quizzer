@@ -1,12 +1,36 @@
-# React + Vite
+# Quizzer - React Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[Live Demo](https://SuyashSinghRajput.github.io/Quizzer/#/)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Overview
 
-## Expanding the ESLint configuration
+**Quizzer** is a React-based quiz application built to practice front-end fundamentals, state management, and React component design. It allows users to take a multiple-choice quiz, track their score, and view a summary of results.  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project also marks my **first experience deploying a React app on GitHub Pages**, learning how to handle routing, build processes, and static hosting.
+
+---
+
+## Features
+
+### Core Features
+- **Homepage:** Welcome screen with a "Start Quiz" button.
+- **Quiz Page:**
+  - Loads 5–10 multiple-choice questions from a local JSON file or Open Trivia DB API.
+  - Shows one question at a time with 4 options.
+  - Users must select an answer to proceed.
+- **Score Tracking:** Tracks correct and incorrect answers.
+- **Results Page:**
+  - Displays the final score (e.g., “You scored 7/10”).
+  - Shows which answers were correct/incorrect.
+  - Allows restarting the quiz.
+
+### Technical Highlights
+- Built with **React functional components** using `useState` and `useEffect`.
+- Uses **React Router (HashRouter)** for navigation between pages.
+- Styled with CSS (responsive design for mobile and desktop).
+- Proper state management to handle quiz flow: Question → Answer → Next → Results.
+- Bonus features implemented:  
+  - Progress indicator (“Question 3 of 10”).  
+  - Restart quiz functionality.  
